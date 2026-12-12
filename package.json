@@ -1,0 +1,11 @@
+{
+    "name": "Keystone Corner Pin",
+    "author": "media-arts-collective",
+    "desc": "Corner-pin / keystone any content so an overshooting projector fits exactly inside a frame",
+    "version": "1.0",
+    "platforms": ["pi/epoch-1", "pi/epoch-2"],
+    "nesting": {
+        "parents": ["top-level"],
+        "childs": ["any"]
+    }
+}

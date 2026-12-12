@@ -1,0 +1,121 @@
+{
+    "name": "Keystone",
+    "optional": [
+        ".*\\.(md|py)$"
+    ],
+    "options": [
+        {
+            "title": "Content",
+            "type": "section",
+            "intro": "Pick what to show. Add any package as a child of this package to warp it, or pick an image or video directly."
+        },
+        {
+            "title": "Content",
+            "name": "content",
+            "type": "resource",
+            "valid": [
+                "child",
+                "image",
+                "video"
+            ],
+            "default": "empty.png",
+            "ui_width": 8
+        },
+        {
+            "title": "Play video audio",
+            "name": "audio",
+            "type": "boolean",
+            "default": false,
+            "ui_width": 4
+        },
+        {
+            "title": "Keystone corners",
+            "type": "section",
+            "intro": "Values are in native display pixels, measured inward from each corner of the full projector image. Turn on the test pattern, then move each corner until the white border sits exactly inside your frame. Corners are color coded: top left red, top right green, bottom right blue, bottom left yellow."
+        },
+        {
+            "title": "Show test pattern",
+            "name": "test_pattern",
+            "type": "boolean",
+            "default": true,
+            "ui_width": 6,
+            "info": "Shows an alignment grid instead of the content. Turn off when done."
+        },
+        {
+            "title": "Background (outside the frame)",
+            "name": "background",
+            "type": "color",
+            "default": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "ui_width": 6
+        },
+        {
+            "title": "Top left X",
+            "name": "tl_x",
+            "type": "integer",
+            "default": 0,
+            "ui_width": 3,
+            "hint": "Pixels to pull the top left corner right (negative pushes it out)"
+        },
+        {
+            "title": "Top left Y",
+            "name": "tl_y",
+            "type": "integer",
+            "default": 0,
+            "ui_width": 3,
+            "hint": "Pixels to pull the top left corner down (negative pushes it out)"
+        },
+        {
+            "title": "Top right X",
+            "name": "tr_x",
+            "type": "integer",
+            "default": 0,
+            "ui_width": 3,
+            "hint": "Pixels to pull the top right corner left (negative pushes it out)"
+        },
+        {
+            "title": "Top right Y",
+            "name": "tr_y",
+            "type": "integer",
+            "default": 0,
+            "ui_width": 3,
+            "hint": "Pixels to pull the top right corner down (negative pushes it out)"
+        },
+        {
+            "title": "Bottom left X",
+            "name": "bl_x",
+            "type": "integer",
+            "default": 0,
+            "ui_width": 3,
+            "hint": "Pixels to pull the bottom left corner right (negative pushes it out)"
+        },
+        {
+            "title": "Bottom left Y",
+            "name": "bl_y",
+            "type": "integer",
+            "default": 0,
+            "ui_width": 3,
+            "hint": "Pixels to pull the bottom left corner up (negative pushes it out)"
+        },
+        {
+            "title": "Bottom right X",
+            "name": "br_x",
+            "type": "integer",
+            "default": 0,
+            "ui_width": 3,
+            "hint": "Pixels to pull the bottom right corner left (negative pushes it out)"
+        },
+        {
+            "title": "Bottom right Y",
+            "name": "br_y",
+            "type": "integer",
+            "default": 0,
+            "ui_width": 3,
+            "hint": "Pixels to pull the bottom right corner up (negative pushes it out)"
+        }
+    ]
+}
